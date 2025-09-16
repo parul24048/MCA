@@ -1,5 +1,6 @@
 @model PMS.ViewModels.AdminCreateUserVM
 @{
+    Layout = null;
     ViewData["Title"] = "Create User";
 }
 
@@ -79,7 +80,7 @@
                         </div>
 
                         <button type="submit" class="btn btn-success">Create</button>
-                        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+                        <a asp-action="ManageUsers" class="btn btn-secondary">Cancel</a>
                     </form>
 
 @section Scripts {

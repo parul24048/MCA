@@ -1,0 +1,39 @@
+.edit-container {
+    height: 100vh;
+}
+
+/* Left side with background image */
+.edit-left {
+    background: url('/img/login-side-image.png') no-repeat center center;
+    background-size: cover;
+    position: relative;
+    color: white;
+}
+
+.edit-left .overlay-text {
+    background-color: rgba(0, 0, 0, 0.5); /* semi-transparent overlay */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.edit-right {
+    background-color: #fff;
+    padding: 40px;
+}
+
+.edit-form {
+    max-width: 400px;
+    width: 100%;
+}
+.edit-form {
+    background: url('/img/project-manager.svg') no-repeat top center;
+    background-size: 80px; /* adjust size */
+    padding-top: 100px; /* push content down so image shows above text */
+}
+.d-flex{
+    align-items: right;
+    justify-content: right;
+    padding-right: 20px;
+    margin-left: auto !important; 
+            
+}

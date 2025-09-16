@@ -25,17 +25,19 @@ namespace PMS.Controllers
         {
             var users = await _ctx.AppUsers.OrderByDescending(u => u.CreateAt).ToListAsync();
             return View(users);
-
-
-            
-
+         }
+         public async Task<IActionResult> ManageUsers(string tab = "ManageUsers")
+        {
+            tab ??="ManageUsers";
+            var users = await _ctx.AppUsers.OrderByDescending(u => u.CreateAt).ToListAsync();
+            return View(users);
         }
 
         
         // ✅ CREATE USER (GET)
         public IActionResult Create()
         {
-            return View();
+            return PartialView("Create");
         }
 
         // ✅ CREATE USER (POST)

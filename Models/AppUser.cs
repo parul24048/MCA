@@ -9,7 +9,7 @@ namespace PMS.Models
         
         
     }
-    public class AppUser 
+    public class AppUser
     {
         [Key]
         public int Id { get; set; }
